@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout · Coral Owl Supply Co.</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="assets/style.css">
+<script src="config.js" defer></script>
+<script src="assets/products.js" defer></script>
+<script src="assets/store.js" defer></script>
+</head>
+<body data-page="checkout">
+<main class="wrap">
+<h1 style="margin-top:20px">Checkout</h1>
+<div id="checkout" class="checkout">
+<form id="co-form" novalidate>
+<fieldset data-step="1">
+<legend>Step 1 of 2: Shipping</legend>
+<label class="opt"><input type="radio" name="ship" value="Standard" checked> Standard: $5, free over $50 (pretend 5–7 days)</label>
+<label class="opt"><input type="radio" name="ship" value="Express"> Express: $12 (pretend 2 days)</label>
+<label class="field">Coupon code (try OWLS10)<input name="coupon" autocomplete="off"></label>
+<p class="note">No address needed: nothing will ship.</p>
+<button type="button" class="btn" id="to-pay">Continue to payment</button>
+</fieldset>
+<fieldset data-step="2" hidden>
+<legend>Step 2 of 2: Payment</legend>
+<p class="warn">This store takes no payment. Never type a real card number into a class site.</p>
+<label class="opt"><input type="radio" name="pay" value="Demo card" checked> Demo card</label>
+<label class="opt"><input type="radio" name="pay" value="Demo wallet"> Demo wallet</label>
+<label class="opt"><input type="radio" name="pay" value="Pay at pickup"> Pay at pickup</label>
+<p><button type="button" class="btn ghost" id="back-ship">Back</button> <button type="submit" class="btn">Place demo order</button></p>
+</fieldset>
+</form>
+<aside aria-label="Order summary"><h2>Order summary</h2><div id="co-sum"></div></aside>
+</div>
+</main>
+</body>
+</html>
